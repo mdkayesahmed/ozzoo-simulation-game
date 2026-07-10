@@ -206,5 +206,3 @@ Victoria University Sydney
 linkedin: www.linkedin.com/in/md-kayes-ahmed
 
 GitHub: https://github.com/mdkayesahmed
-
-LinkedIn: (Add your LinkedIn URL)
