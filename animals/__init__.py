@@ -1,0 +1,1 @@
+# Makes "animals" a package.
